@@ -1,0 +1,335 @@
+.login-body{
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    min-height: 100vh; 
+    background: black; 
+    color: rgb(78, 3, 198);
+}
+.login-container{
+    margin:0 15px;
+}
+.login-box{
+    width: 100%; 
+    max-width: 450px; 
+    padding: 30px; 
+    background: #452360; 
+    border-radius: 10px; 
+    box-shadow: 0 0 10px  rgba(0,0, 0,0.1);
+}
+.login-font{
+    color: black;
+    text-shadow: -1px -1px 0 black;
+    font-size: 34px; 
+    text-align: center; 
+    margin-bottom: 20px;
+}
+.login-input{
+    width: 900px;
+    max-width: 390px;
+    padding: 30px;
+    background: #28212bb2;
+    border-radius: 6px;
+    border: none;
+    font-size: 16px;
+    color: #fdfdfd;
+    margin-bottom: 20px;
+}
+.login-input:hover{
+    border-color: #333;
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+body{
+    background-color: #000000;
+    min-height: 100vh;
+    padding-bottom: 100px;
+    
+}
+video{
+    width: 600px;
+    height: 500px !important;
+    object-fit: contain;
+}
+
+
+
+.tagline{
+    font-style: italic;
+    font-size: 1.2em;
+    color: #17ff06;
+    margin-top: 5px;
+    
+}
+.shabakah-logo{
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    margin-left: 0;
+    margin-top: 0;
+    height: 100px;
+    cursor: pointer;
+}
+
+header {
+    background-color: #000000db;
+    color: rgb(255, 255, 255);
+    padding: 20px;
+    text-align: center;
+    
+}
+header h1 {
+    margin: 10px 0 5px;
+    font-size: 28px;
+}
+header p {
+   font-size: 14px;
+   font-style: italic;
+}
+.header-title{
+    color: #7604e0;
+}
+
+
+h1,h2,h3,p{
+    color: white;
+    text-align: left;
+    margin-top: 30px;
+    font-family: arial;
+}
+p{
+    font-size: 20px;
+}
+ul {
+    width: 100%;
+    max-width: 400px;
+    list-style-type: none;
+    padding-left: 0;
+}
+ul li {
+    background: #370562;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-left: 5px solid #004080;
+}
+nav a{
+    text-decoration: none;
+   --glow-color: rgb(217,176,255);
+   --glow-spread-color: rgba(191, 123, 255,0.781);
+   --enhanced-glow-color:rgb(231,206,255);
+   --btn-color:rgb(100,61,136);
+   border: 0.25em solid var(--glow-color);
+   padding: 1em 3em;
+   color: var(--glow-color);
+   font-size: 15px;
+   font-weight: bold;
+   background-color: var(--btn-color);
+   border-radius: 1em;
+   outline: none;
+   box-shadow: 0 0 1em 0.25em var(--glow-color),
+   0 0 4em 1em var(--glow-spread-color),
+   inset 0 0 0.75em 0.25em var(--glow-color);
+   text-shadow: 0 0 0.5em var(--glow-color);
+   position: relative;
+   transition: all 0.3s;
+   margin-left: 30px;
+   cursor: pointer;
+}
+nav a::after{
+    pointer-events: none;
+    content: "";
+    position: absolute;
+    top:120%;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: var(--glow-spread-color);
+    filter: blur(2em);
+    opacity: 0.7;
+    transform: perspective(1.5em) rotateX(35deg) scale(1,0.6);
+
+}
+
+nav a:hover{
+    color:var(--btn-color);
+    background-color: var(--glow-color);
+    box-shadow: 0 0 1em 0.25em var(--glow-color),
+    0 0 4em 2em var(--glow-spread-color),
+    inset 0 0 0.75em 0.25em var(--glow-color);
+}
+nav a:active{
+    box-shadow: 0 0 0.6em 0.25em var(--glow-color),
+    0 0 2.5em 2em var(--glow-spread-color),
+    inset 0 0 0.5em 0.25em var(--glow-color);
+}
+
+input{
+    display: block;
+    margin: 10px 0;
+    padding: 10px;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 6px;
+    font-size: 16px;
+    border: 1px solid black;
+    color: #000000;
+    margin-bottom: 10px;
+}
+input:hover{
+    border-color: #303030;
+}
+.input-attendance{
+    display: block;
+    margin: 10px 0;
+    padding: 10px;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 6px;
+    font-size: 16px;
+    border: 1px solid black;
+    color: #000000;
+    margin-bottom: 60px;
+}
+.input-attendance:hover{
+    border-color: #303030;
+}
+
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    color: rgb(118, 203, 243);
+}
+  table, th, td {
+    border: 1px solid #7c3dafa6;
+}
+  th, td {
+    padding: 10px;
+    text-align: left;
+}
+.invisible{
+    border: 0px solid #7c3dafa6;
+    
+}
+.footer-p {
+    background-color: #000000c1;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+.login-button{
+    width: 100%;
+    max-width: 430px;
+    --glow-color: rgb(217,176,255);
+    --glow-spread-color: rgba(191, 123, 255,0.781);
+    --enhanced-glow-color:rgb(231,206,255);
+    --btn-color:rgb(100,61,136);
+    border: 0.25em solid var(--glow-color);
+    padding: 1em 3em;
+    color: var(--glow-color);
+    font-size: 15px;
+    font-weight: bold;
+    background-color: var(--btn-color);
+    border-radius: 1em;
+    outline: none;
+    box-shadow: 0 0 1em 0.25em var(--glow-color),
+    0 0 4em 1em var(--glow-spread-color),
+    inset 0 0 0.75em 0.25em var(--glow-color);
+    text-shadow: 0 0 0.5em var(--glow-color);
+    position: relative;
+    transition: all 0.3s;
+    margin-left: 10px;
+    cursor: pointer;
+
+}
+.login-button::after{
+    pointer-events: none;
+    content: "";
+    position: absolute;
+    top:120%;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: var(--glow-spread-color);
+    filter: blur(2em);
+    opacity: 0.7;
+    transform: perspective(1.5em) rotateX(35deg) scale(1,0.6);
+}
+.login-button:active{
+    box-shadow: 0 0 0.6em 0.25em var(--glow-color),
+    0 0 2.5em 2em var(--glow-spread-color),
+    inset 0 0 0.5em 0.25em var(--glow-color);
+}
+.login-button:hover{
+    color:var(--btn-color);
+    background-color: var(--glow-color);
+    box-shadow: 0 0 1em 0.25em var(--glow-color),
+    0 0 4em 2em var(--glow-spread-color),
+    inset 0 0 0.75em 0.25em var(--glow-color);
+
+}
+form input[type="submit"]{
+    width: 100%;
+    max-width: 430px;
+    --glow-color: rgb(217,176,255);
+    --glow-spread-color: rgba(191, 123, 255,0.781);
+    --enhanced-glow-color:rgb(231,206,255);
+    --btn-color:rgb(100,61,136);
+    border: 0.25em solid var(--glow-color);
+    padding: 1em 3em;
+    color: var(--glow-color);
+    font-size: 15px;
+    font-weight: bold;
+    background-color: var(--btn-color);
+    border-radius: 1em;
+    outline: none;
+    box-shadow: 0 0 1em 0.25em var(--glow-color),
+    0 0 4em 1em var(--glow-spread-color),
+    inset 0 0 0.75em 0.25em var(--glow-color);
+    text-shadow: 0 0 0.5em var(--glow-color);
+    position: relative;
+    transition: all 0.3s;
+    margin-left: 10px;
+    cursor: pointer;
+}
+form input[type="submit"]::after{
+    pointer-events: none;
+    content: "";
+    position: absolute;
+    top:120%;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: var(--glow-spread-color);
+    filter: blur(2em);
+    opacity: 0.7;
+    transform: perspective(1.5em) rotateX(35deg) scale(1,0.6);
+}
+form input[type="submit"]:active{
+    box-shadow: 0 0 0.6em 0.25em var(--glow-color),
+    0 0 2.5em 2em var(--glow-spread-color),
+    inset 0 0 0.5em 0.25em var(--glow-color);
+}
+form input[type="submit"]:hover{
+    color:var(--btn-color);
+    background-color: var(--glow-color);
+    box-shadow: 0 0 1em 0.25em var(--glow-color),
+    0 0 4em 2em var(--glow-spread-color),
+    inset 0 0 0.75em 0.25em var(--glow-color);
+}
+.volunteer-highlight {
+    padding: 120px 0; 
+}
+
+
+
